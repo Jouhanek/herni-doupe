@@ -126,6 +126,108 @@ updateUI();
 
     <main>
 <p style="text-align: center; background-color: #104246;; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Vítejte na Herním doupěti! Chcete se dozvědět více o možnostech na tomto webu? Tak zajděte na stránku <a href="about.html" class="btn" >o nás.</a></p>
+        <h2 style="text-align: center;">Nejhranější hry</h2>
+<style>
+  /* Mřížka, která vysází položky do 3 sloupců */
+  .galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 stejně široké sloupce */
+    gap: 20px; /* Mezera mezi kartami */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  /* Styl pro jednotlivé karty v galerii */
+  .galerie-polozka {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  /* Sjednocení velikosti všech obrázků */
+  .galerie-polozka img {
+    width: 100%;
+    height: 200px; /* Pevná výška pro všechny obrázky */
+    object-fit: cover; /* Ořízne obrázek tak, aby deformací neztratil poměr stran */
+    border-radius: 5px;
+    display: block;
+  }
+
+  /* Úprava pro mobilní telefony (aby 3 sloupce na malém displeji nebyly moc zmáčknuté) */
+  @media (max-width: 768px) {
+    .galerie {
+      grid-template-columns: 1fr; /* Na mobilu budou pod sebou */
+    }
+  }
+</style>
+  <div class="galerie">
+
+    <!-- Obrázek 1 -->
+    <div class="galerie-polozka">
+      <h3>Minecraft</h3>
+      <a href="minecraft.html" target="_blank">
+        <img src="minecraft.jpg" alt="Obrázek 1">
+      </a>
+    </div>
+
+    <!-- Obrázek 2 -->
+    <div class="galerie-polozka">
+      <h3>Roblox</h3>
+      <a href="roblox.html" target="_blank">
+        <img src="roblox.jpg" alt="Obrázek 2">
+      </a>
+    </div>
+
+    <!-- Obrázek 3 -->
+    <div class="galerie-polozka">
+      <h3>Brawl Stars</h3>
+      <a href="brawlstars.html" target="_blank">
+        <img src="brawlstars.jpg" alt="Obrázek 3">
+      </a>
+    </div>
+
+    <!-- Obrázek 4 -->
+    <div class="galerie-polozka">
+      <h3>Fortnite</h3>
+      <a href="https://www.youtube.com" target="_blank">
+        <img src="https://picsum.photos/300/200?random=4" alt="Obrázek 4">
+      </a>
+    </div>
+
+    <!-- Obrázek 5 -->
+    <div class="galerie-polozka">
+      <h3>CS:GO</h3>
+      <a href="https://www.github.com" target="_blank">
+        <img src="https://picsum.photos/300/200?random=5" alt="Obrázek 5">
+      </a>
+    </div>
+
+    <!-- Obrázek 6 -->
+    <div class="galerie-polozka">
+      <h3>Among Us</h3>
+      <a href="https://www.reddit.com" target="_blank">
+        <img src="https://picsum.photos/300/200?random=6" alt="Obrázek 6">
+      </a>
+    </div>
+
+    <!-- Obrázek 7 -->
+    <div class="galerie-polozka">
+      <h3>Bloons TD6</h3>
+      <a href="https://www.w3schools.com" target="_blank">
+        <img src="https://picsum.photos/300/200?random=7" alt="Obrázek 7">
+      </a>
+    </div>
+
+    <!-- Obrázek 8 -->
+    <div class="galerie-polozka">
+      <h3>Valorant</h3>
+      <a href="https://www.developer.mozilla.org" target="_blank">
+        <img src="https://picsum.photos/300/200?random=8" alt="Obrázek 8">
+      </a>
+    </div>
     </main>
 
     <footer>
